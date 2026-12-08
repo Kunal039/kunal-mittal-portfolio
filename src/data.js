@@ -68,6 +68,7 @@ export const projects = [
     meta: "Team project, sole developer",
     stack: "Python, Flask, React, MLflow, DVC, Docker",
     link: "https://voltcast-forecast.vercel.app",
+    repo: "https://github.com/Kunal039/voltcast",
     points: [
       "Built an end-to-end MLOps system that forecasts hourly household electricity use 1–48 hours ahead from 2M+ one-minute readings and flags peak-consumption hours.",
       "Deployed a Random Forest model with 22% lower error (MAE) than the baseline; the peak-hour classifier reaches 85.7% accuracy and 0.91 ROC-AUC.",
@@ -80,21 +81,64 @@ export const projects = [
     meta: "Code Yudh 2026 Hackathon, team lead",
     stack: "Python, FastAPI, WebSocket, Whisper, JavaScript PWA",
     link: "https://nazar-codevators.vercel.app",
+    repo: "https://github.com/Kunal039/Nazar_CodeVators",
     points: [
       "Led a 3-member team to build a tool that transcribes calls on-device with Whisper (~0.7 s per sentence) and warns users in Hindi, Punjabi or English of \"digital arrest\" scams.",
       "Caught 54/54 scripted scam test calls before money was requested and stayed quiet on 57/58 genuine calls; detector and privacy tests run in GitHub Actions on every change.",
     ],
   },
   {
+    title: "Synapse",
+    subtitle: "Live control tower for resilient supply chains",
+    meta: "Personal project",
+    stack: "Node.js, JavaScript, Graph algorithms, Claude API, GitHub Actions",
+    repo: "https://github.com/Kunal039/synapse-resilient-supply-chain",
+    points: [
+      "Modelled a multi-tier supply chain (~27 nodes, from raw-material suppliers to customer regions) across electronics, textile and auto product lines, with backup suppliers and single-source risk flags.",
+      "Wrote a breadth-first \"blast radius\" simulation that propagates any disruption downstream while respecting product-line boundaries, and scores impact with a transparent formula.",
+      "Built an Autonomy Gate that auto-executes low-risk responses and escalates high-risk ones to a human approval card, with an LLM-written reasoning trail and an offline fallback.",
+    ],
+  },
+];
+
+// Smaller cards shown under "More projects".
+export const moreProjects = [
+  {
+    title: "Parali Setu",
+    subtitle: "Stop the burn, sell the straw",
+    meta: "Zinnovatio 4.0 hackathon",
+    stack: "JavaScript, HTML/CSS, Data visualisation",
+    link: "https://parali-setu-five.vercel.app",
+    summary:
+      "A bilingual (English/Punjabi) prototype that maps farm fires across Punjab's districts against idle residue machines, helps farmers compare alternatives to stubble burning, and pools straw for biogas, paper and power plants.",
+  },
+  {
     title: "Enrolla",
     subtitle: "Student management system",
-    meta: "",
+    meta: "MERN",
     stack: "MongoDB, Express, React, Node.js, JWT",
     link: "https://enrolla-app.vercel.app",
-    points: [
-      "Built a MERN business application with REST APIs, JWT authentication and role-based access (admin/staff), plus search, filtering, pagination and an analytics dashboard.",
-      "Deployed on Vercel with Express as a serverless function and MongoDB Atlas, configured through environment variables.",
-    ],
+    repo: "https://github.com/Kunal039/enrolla",
+    summary:
+      "REST APIs, JWT authentication and admin/staff roles, with search, filtering, pagination and an analytics dashboard; deployed on Vercel with Express as a serverless function.",
+  },
+  {
+    title: "Repeat-Purchase Prediction",
+    subtitle: "Retail customer analytics",
+    meta: "Machine learning",
+    stack: "Python, scikit-learn, pytest",
+    repo: "https://github.com/Kunal039/retail-repeat-purchase-prediction",
+    summary:
+      "Compared 7 classifiers with 5-fold cross-validation to predict which customers buy again within 30 days; tuning lifted recall on repeat buyers from 0.49 to 0.75 at 0.80 ROC-AUC.",
+  },
+  {
+    title: "DefectSense",
+    subtitle: "Predictive quality control",
+    meta: "Manufacturing ML",
+    stack: "Python, scikit-learn, FastAPI",
+    repo: "https://github.com/Kunal039/DefectSense",
+    summary:
+      "Predicts defect probability from machine and process parameters, ranks the likely causes and raises alerts with corrective actions, through a REST API and a web app with batch CSV checks.",
   },
 ];
 

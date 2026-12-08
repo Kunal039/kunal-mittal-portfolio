@@ -4,6 +4,7 @@ import {
   education,
   skills,
   projects,
+  moreProjects,
   publication,
   patents,
   achievements,
@@ -23,7 +24,7 @@ const facts = [
   ["1", "app live on Google Play"],
   ["1", "IEEE-published paper"],
   ["3", "published patents"],
-  ["4", "shipped projects"],
+  [String(projects.length + moreProjects.length), "projects built"],
 ];
 
 // Fade sections in as they scroll into view.
@@ -76,7 +77,23 @@ function Section({ id, num, title, children, className = "" }) {
   );
 }
 
-const host = (url) => url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
+function ProjectLinks({ p }) {
+  if (!p.link && !p.repo) return null;
+  return (
+    <div className="project-links">
+      {p.link && (
+        <a href={p.link} target="_blank" rel="noreferrer" className="project-link">
+          Live site ↗
+        </a>
+      )}
+      {p.repo && (
+        <a href={p.repo} target="_blank" rel="noreferrer" className="project-link quiet">
+          Code on GitHub ↗
+        </a>
+      )}
+    </div>
+  );
+}
 
 export default function App() {
   useReveal();
@@ -217,12 +234,22 @@ export default function App() {
                       <li key={s}>{s}</li>
                     ))}
                   </ul>
-                  {p.link && (
-                    <a href={p.link} target="_blank" rel="noreferrer" className="project-link">
-                      {host(p.link)} ↗
-                    </a>
-                  )}
+                  <ProjectLinks p={p} />
                 </div>
+              </article>
+            ))}
+          </div>
+
+          <h3 className="more-title">More projects</h3>
+          <div className="more-projects">
+            {moreProjects.map((p) => (
+              <article key={p.title} className="mini">
+                <p className="mini-meta">{p.meta}</p>
+                <h4>{p.title}</h4>
+                <p className="mini-sub">{p.subtitle}</p>
+                <p className="mini-summary">{p.summary}</p>
+                <p className="mini-stack">{p.stack}</p>
+                <ProjectLinks p={p} />
               </article>
             ))}
           </div>
