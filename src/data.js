@@ -57,6 +57,8 @@ export const projects = [
     subtitle: "Hospital & lab appointment and live-queue app",
     meta: "Published on the Google Play Store",
     stack: "React Native (Expo), Supabase, Razorpay",
+    link: "https://play.google.com/store/apps/details?id=com.waitless.waitless",
+    linkLabel: "Get it on Google Play",
     points: [
       "Built and published a mobile app that lets patients book doctors and lab tests, pay online, and track a live queue token with an estimated wait time.",
       "Implemented OTP login, role-based panels for patients, reception, lab staff and admins, real-time queue updates, and server-verified payments.",
@@ -92,6 +94,7 @@ export const projects = [
     subtitle: "Live control tower for resilient supply chains",
     meta: "Personal project",
     stack: "Node.js, JavaScript, Graph algorithms, Claude API, GitHub Actions",
+    link: "https://synapse-control-tower.vercel.app",
     repo: "https://github.com/Kunal039/synapse-resilient-supply-chain",
     points: [
       "Modelled a multi-tier supply chain (~27 nodes, from raw-material suppliers to customer regions) across electronics, textile and auto product lines, with backup suppliers and single-source risk flags.",
@@ -109,6 +112,7 @@ export const moreProjects = [
     meta: "Zinnovatio 4.0 hackathon",
     stack: "JavaScript, HTML/CSS, Data visualisation",
     link: "https://parali-setu-five.vercel.app",
+    repo: "https://github.com/Kunal039/parali-setu",
     summary:
       "A bilingual (English/Punjabi) prototype that maps farm fires across Punjab's districts against idle residue machines, helps farmers compare alternatives to stubble burning, and pools straw for biogas, paper and power plants.",
   },
@@ -136,6 +140,7 @@ export const moreProjects = [
     subtitle: "Predictive quality control",
     meta: "Manufacturing ML",
     stack: "Python, scikit-learn, FastAPI",
+    link: "https://defectsense.vercel.app",
     repo: "https://github.com/Kunal039/DefectSense",
     summary:
       "Predicts defect probability from machine and process parameters, ranks the likely causes and raises alerts with corrective actions, through a REST API and a web app with batch CSV checks.",

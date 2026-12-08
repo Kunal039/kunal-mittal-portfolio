@@ -83,7 +83,7 @@ function ProjectLinks({ p }) {
     <div className="project-links">
       {p.link && (
         <a href={p.link} target="_blank" rel="noreferrer" className="project-link">
-          Live site ↗
+          {p.linkLabel || "Live site"} ↗
         </a>
       )}
       {p.repo && (
