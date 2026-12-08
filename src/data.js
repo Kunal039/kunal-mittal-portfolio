@@ -131,6 +131,7 @@ export const moreProjects = [
     subtitle: "Retail customer analytics",
     meta: "Machine learning",
     stack: "Python, scikit-learn, pytest",
+    link: "https://repeat-purchase-predictor.vercel.app",
     repo: "https://github.com/Kunal039/retail-repeat-purchase-prediction",
     summary:
       "Compared 7 classifiers with 5-fold cross-validation to predict which customers buy again within 30 days; tuning lifted recall on repeat buyers from 0.49 to 0.75 at 0.80 ROC-AUC.",
